@@ -1,0 +1,10 @@
+{
+	"chartmonitor-config":
+	{
+		"time-frames":["M1", "M5", "M15", "D1", "W1", "Y1"],
+	},
+	"trade-config":
+	{
+
+	}
+}
