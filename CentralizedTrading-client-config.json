@@ -1,4 +1,4 @@
 {
-	"main-server":"127.0.0.1:8000",
-	"second-server":"127.0.0.2:8000"
+	"main-server":"103.14.227.74",
+	"second-server":"127.0.0.2"
 }
